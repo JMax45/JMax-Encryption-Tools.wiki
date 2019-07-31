@@ -1,4 +1,3 @@
-![JET logo](https://imgur.com/a/Qi7T5mX)
 ## What is JET
 
 This program was developed by one of the founders of JZ-Software.

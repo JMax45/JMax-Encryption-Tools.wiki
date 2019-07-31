@@ -4,3 +4,5 @@ Here you can find all the JET versions, each version will be available for downl
 The first official version of JET, includes 4 encryption methods with all major bugs fixed.
 It includes the [caesar](https://en.wikipedia.org/wiki/Caesar_cipher), [morse](https://en.wikipedia.org/wiki/Morse_code), [vigenere](https://en.wikipedia.org/wiki/Vigen%C3%A8re_cipher) and [substitution](https://en.wikipedia.org/wiki/Substitution_cipher) encryption method.
 The major difference of this version from the alpha versions is the transition from [Tkinter](https://en.wikipedia.org/wiki/Tkinter) to [PyQt](https://en.wikipedia.org/wiki/PyQt) interface.
+
+[Download](https://www.mediafire.com/file/pfdo3z4118w7am0/JET1-0.zip/file)

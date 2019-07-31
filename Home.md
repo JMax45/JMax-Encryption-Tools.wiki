@@ -8,5 +8,4 @@ Of course this program is still under development and will be improved over time
 ## Functions
 
 JET is a graphic program that collects various encryption methods and makes them available in a very simple design.
-
-Ogni metodo di crittografia ha le sue opzioni che possono essere cambiate.
+Each encryption method has its options that can be changed.

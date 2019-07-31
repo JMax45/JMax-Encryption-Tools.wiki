@@ -1,4 +1,4 @@
-Here you can find all the jet versions, each version will be available for download but it is recommended to download the last one because it will be the most up-to-date.
+Here you can find all the JET versions, each version will be available for download but it is recommended to download the last one because it will be the most up-to-date.
 
 ## 1.0
 The first official version of JET, includes 4 encryption methods with all major bugs fixed.

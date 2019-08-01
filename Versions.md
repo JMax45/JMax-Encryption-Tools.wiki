@@ -3,6 +3,8 @@ Here you can find all the JET versions, each version will be available for downl
 ## 1.0.1 
 The graphic of the program has been changed with new colors and backgrounds.
 
+[Download](https://www.mediafire.com/file/4am4bhal4k2h8cc/JET1-0-1.zip/file)
+
 ## 1.0
 The first official version of JET, includes 4 encryption methods with all major bugs fixed.
 It includes the [caesar](https://en.wikipedia.org/wiki/Caesar_cipher), [morse](https://en.wikipedia.org/wiki/Morse_code), [vigenere](https://en.wikipedia.org/wiki/Vigen%C3%A8re_cipher) and [substitution](https://en.wikipedia.org/wiki/Substitution_cipher) encryption method.

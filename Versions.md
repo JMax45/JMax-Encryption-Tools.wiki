@@ -1,5 +1,12 @@
 Here you can find all the JET versions, each version will be available for download but it is recommended to download the last one because it will be the most up-to-date.
 
+## 1.0.2
+Added a new function that allows you to save encrypted messages in a file that can later be opened. 
+When the file is opened the program automatically discovers in which method the message is encrypted and decrypts it.
+A function that facilitates and speeds up the exchange of messages between users because all the decryption process takes place automatically.
+
+[Download](Avaible Soon)
+
 ## 1.0.1 
 The graphic of the program has been changed with new colors and backgrounds.
 

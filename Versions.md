@@ -4,6 +4,7 @@ Here you can find all the JET versions, each version will be available for downl
 Added a new function that allows you to save encrypted messages in a file that can later be opened. 
 When the file is opened the program automatically discovers in which method the message is encrypted and decrypts it.
 A function that facilitates and speeds up the exchange of messages between users because all the decryption process takes place automatically.
+This function will be improved with time.
 
 [Download](https://www.mediafire.com/file/vewyis6oueezcfd/JET1-0-2.zip/file)
 

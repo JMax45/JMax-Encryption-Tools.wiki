@@ -1,6 +1,6 @@
 Here you can find all the JET versions, each version will be available for download but it is recommended to download the last one because it will be the most up-to-date.
 
-[1.0](#10)  [1.0.1]()
+[1.0](#10) | [1.0.1]()
 
 ## 1.0.3 (In progress from 10/08/19)
 A new tool that can encrypt and decrypt txt files with the help of [AES](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard).

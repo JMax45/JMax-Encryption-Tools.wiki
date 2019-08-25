@@ -4,6 +4,7 @@ Here you can find all the JET versions, each version will be available for downl
 
 ## 1.0.3 (In progress from 10/08/19, debug phase from 12/08/19)
 A new tool that can encrypt and decrypt files with the help of [AES](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard).
+Added the full version of [PGEN](https://github.com/JMax45/PasswordGenerator) as a tool.
 
 [Download](Avaible soon)
 

@@ -1,12 +1,12 @@
 Here you can find all the JET versions, each version will be available for download but it is recommended to download the last one because it will be the most up-to-date.
 
-[1.0](#10) | [1.0.1](#101) | [1.0.2](#102)
+[1.0](#10) | [1.0.1](#101) | [1.0.2](#102) | [1.0.3](#103)
 
-## 1.0.3 (In progress from 10/08/19, debug phase from 12/08/19)
+## 1.0.3
 A new tool that can encrypt and decrypt files with the help of [AES](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard).
 Added the full version of [PGEN](https://github.com/JMax45/PasswordGenerator) as a tool.
 
-[Download](Avaible soon)
+[Download](https://www.mediafire.com/file/enfw53ofxhgc4vb/JET1-0-3.zip/file)
 
 ## 1.0.2
 Added a new function that allows you to save encrypted messages in a file that can later be opened. 
